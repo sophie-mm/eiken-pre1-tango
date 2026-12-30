@@ -1,8 +1,8 @@
 "use strict";
-/* 英検準1級 単語アプリ service worker (ver4)
+/* 英検準1級 単語アプリ service worker (ver5)
    network-first: オンライン時は常に最新版を取得し、取得できたらキャッシュを更新。
    オフライン時のみキャッシュから返す。版を上げるときは CACHE 名の版数を変えること。 */
-var CACHE = "eiken-pre1-cache-v6";
+var CACHE = "eiken-pre1-cache-v7";
 var CORE = [
   "./",
   "./index.html",
